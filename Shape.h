@@ -2,6 +2,7 @@
 #define SHAPE_H
 
 #include <string>
+#include <stdexcept>
 #include "Point2D.h"
 
 // clase abstracta base para todas las figuras

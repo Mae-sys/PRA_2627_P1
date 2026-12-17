@@ -1,20 +1,16 @@
 #include <iostream>
 #include "Node.h"
 
-int main() {
-    Node<char>* first = new Node<char>('a');
-    first = new Node<char>('b', first);
-    first = new Node<char>('c', first);
+int main(){
+    Node<char>* first = new Node<char>('A');
+    first = new Node<char>('R', first);
+    first = new Node<char>('P', first);
+
+    std::cout << "Secuencia: ";
     Node<char>* aux = first;
-    while (aux != nullptr) {
-        std::cout << *aux << " ";
+    while (aux != nullptr){
+        std::cout << aux->data << " ";
         aux = aux->next;
     }
     std::cout << std::endl;
-    while (first != nullptr) {
-        Node<char>* tmp = first->next;
-        delete first;
-        first = tmp;
-    }
-    return 0;
 }
